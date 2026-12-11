@@ -1,3 +1,3 @@
 Modelo,Parámetros,Épocas efectivas,Tiempo de entrenamiento (s),Pérdida test,Exactitud test,F1 negativo,F1 neutral,F1 positivo,F1 macro
-SimpleRNN + GloVe,1027363,3,81,0.5947,0.7637,0.852,0.581,0.673,0.702
-GRU + GloVe,1024867,6,67,0.5201,0.7904,0.871,0.614,0.723,0.736
+SimpleRNN + GloVe,1022499,3,81,0.63,0.7443,0.832,0.562,0.685,0.693
+GRU + GloVe,1081507,2,61,0.5474,0.7776,0.853,0.628,0.73,0.737
