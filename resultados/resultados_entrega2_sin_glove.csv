@@ -1,0 +1,4 @@
+Modelo,Parámetros,Épocas efectivas,Tiempo de entrenamiento (s),Pérdida test,Exactitud test,F1 negativo,F1 neutral,F1 positivo,F1 macro
+SimpleRNN (conserva stopwords),319875,3,50,0.6448,0.7477,0.839,0.555,0.673,0.689
+GRU (conserva stopwords),1308227,2,67,0.6228,0.7627,0.841,0.613,0.678,0.711
+GRU (sin stopwords),1290819,2,67,0.6172,0.7713,0.856,0.568,0.681,0.701
