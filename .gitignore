@@ -29,3 +29,4 @@ dist/
 resultados_keras_tuner/
 # Vectores GloVe descargados (archivo grande)
 data/glove/
+/modelos/bert_best.pt
